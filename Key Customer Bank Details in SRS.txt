@@ -1,0 +1,28 @@
+Key Customer Bank Details in SRS
+Customer Personal Info: Name (Last, First), Address, Email,
+Phone Number, Date of Birth.
+
+Account Details: Account Number (unique), Account Type
+(Checking, Savings), Branch Details, Account Currency.
+
+Authentication Data: User ID, Password
+ (hashed), PIN, Security Questions.
+
+Transaction/Status Data: Current Balance,
+Available Balance, Account Status (Active, Frozen, Closed). 
+
+Functional Requirements (Validations & Rules)
+Input Constraints: Account numbers must be unique;
+
+Phone/Email fields cannot contain invalid characters.
+
+Validation Rules: Account number must not be blank; 
+Minimum initial deposit is often specified (e.g., ₹500).
+
+Operations: Features to view account details, 
+update profiles, or initiate transfers. 
+
+Non-Functional Requirements
+Security: Data encryption using SSL/TLS, secure password hashing.
+
+Data Integrity: Validating that the customer ID associates correctly with the account. 
